@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sibawayh"
+version = "1.0.0"
+description = "Sovereign BPE-Free Classical Arabic Syntactic Translation Engine"
+authors = [
+    {name = "Ihya Tafsir / AynEngine Computational Philology", email = "research@ihyatafsir.org"}
+]
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.8"
+keywords = ["arabic", "nlp", "classical-arabic", "morphology", "syntax", "sibawayh", "farahidi", "bpe-free"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing :: Linguistic"
+]
+
+[project.scripts]
+sibawayh = "sibawayh.cli:main"
